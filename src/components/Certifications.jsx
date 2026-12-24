@@ -224,9 +224,7 @@ export default function Certifications() {
             <p>
               AI Research & Development Intern (DPro Mentor)
               <br />
-              GS-JTI Program •
-
-              Project: Context-Aware Learning Continuity
+              GS-JTI Program • Project: Context-Aware Learning Continuity
             </p>
           </div>
 
