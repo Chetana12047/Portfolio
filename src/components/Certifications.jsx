@@ -206,70 +206,92 @@ export default function Certifications() {
           Internships
 
         </p>
-     
+
         <div className="certifications-grid">
+
+          <div className="certificate-card">
+            <div className="certificate-header">
+              <h3>DIVIC Corp. | METI, Japan</h3>
+              <button
+                onClick={() =>
+                  openCertificate("/certificates/divic-corp.pdf")
+                }
+              >
+                View
+              </button>
+            </div>
+
+            <p>
+              AI Research & Development Intern (DPro Mentor)
+              <br />
+              GS-JTI Program •
+
+              Project: Context-Aware Learning Continuity
+            </p>
+          </div>
+
           <div className="certificate-card">
 
-              <div className="certificate-header">
-                <h3>Oasis Infobyte</h3>
-                <button
-                  onClick={() =>
-                    openCertificate("/certificates/oasis.pdf")
-                  }
-                >
-                  View
-                </button>
-              </div>
-
-              <p>
-                Technical Intern
-                <br />
-                Python Programming • Java Development • Data Science • Security Analyst
-              </p>
-
+            <div className="certificate-header">
+              <h3>Oasis Infobyte</h3>
+              <button
+                onClick={() =>
+                  openCertificate("/certificates/oasis.pdf")
+                }
+              >
+                View
+              </button>
             </div>
 
-            <div className="certificate-card">
+            <p>
+              Technical Intern
+              <br />
+              Python Programming • Java Development • Data Science • Security Analyst
+            </p>
 
-              <div className="certificate-header">
-                <h3>Internship Studio</h3>
-                <button
-                  onClick={() =>
-                    openCertificate("/certificates/internshipstudio.pdf")
-                  }
-                >
-                  View
-                </button>
-              </div>
+          </div>
 
-              <p>
-                Data Analytics Intern
-                <br />
-                Hands-on experience in data analysis, reporting and visualization.
-              </p>
+          <div className="certificate-card">
 
+            <div className="certificate-header">
+              <h3>Internship Studio</h3>
+              <button
+                onClick={() =>
+                  openCertificate("/certificates/internshipstudio.pdf")
+                }
+              >
+                View
+              </button>
             </div>
 
-            <div className="certificate-card">
+            <p>
+              Data Analytics Intern
+              <br />
+              Hands-on experience in data analysis, reporting and visualization.
+            </p>
 
-              <div className="certificate-header">
-                <h3>Skill Vedant</h3>
-                <button
-                  onClick={() =>
-                    openCertificate("/certificates/skills-vedant.pdf")
-                  }
-                >
-                  View
-                </button>
-              </div>
+          </div>
 
-              <p>
-                AI & Gen AI
-                <br />
-                AI • Generative AI • Industry-Oriented Projects • Technical Skill Development
-              </p>
+          <div className="certificate-card">
 
+            <div className="certificate-header">
+              <h3>Skill Vedant</h3>
+              <button
+                onClick={() =>
+                  openCertificate("/certificates/skills-vedant.pdf")
+                }
+              >
+                View
+              </button>
             </div>
+
+            <p>
+              AI & Gen AI Intern
+              <br />
+              AI • Generative AI • Industry-Oriented Projects • Technical Skill Development
+            </p>
+
+          </div>
 
 
         </div>
@@ -286,46 +308,46 @@ export default function Certifications() {
 
           <div className="certificate-card">
 
-              <div className="certificate-header different-positioning">
-                <h3>
-                  14th International Conference on Contemporary Engineering &
-                  Technology
-                </h3>
-                <button
-                  onClick={() =>
-                    openCertificate("/certificates/ICCET.pdf")
-                  }
-                >
-                  View
-                </button>
-              </div>
-
-              <p> ICCET 2026 <br />
-                Presented — SkillSage: Adaptive Career Roadmap Generator
-              </p>
-
+            <div className="certificate-header different-positioning">
+              <h3>
+                14th International Conference on Contemporary Engineering &
+                Technology
+              </h3>
+              <button
+                onClick={() =>
+                  openCertificate("/certificates/ICCET.pdf")
+                }
+              >
+                View
+              </button>
             </div>
 
-            <div className="certificate-card">
+            <p> ICCET 2026 <br />
+              Presented — SkillSage: Adaptive Career Roadmap Generator
+            </p>
 
-              <div className="certificate-header different-positioning">
-                <h3>
-                  4th International Conference on Computational Applied Sciences & Their Applications
-                </h3>
-                <button
-                  onClick={() =>
-                    openCertificate("/certificates/ICCASA.pdf")
-                  }
-                >
-                  View
-                </button>
-              </div>
+          </div>
 
-              <p> ICCASA 2026 <br />
-                Presented — Neurotrace: Behavioral Productivity Analytics Platform
-              </p>
+          <div className="certificate-card">
 
+            <div className="certificate-header different-positioning">
+              <h3>
+                4th International Conference on Computational Applied Sciences & Their Applications
+              </h3>
+              <button
+                onClick={() =>
+                  openCertificate("/certificates/ICCASA.pdf")
+                }
+              >
+                View
+              </button>
             </div>
+
+            <p> ICCASA 2026 <br />
+              Presented — Neurotrace: Behavioral Productivity Analytics Platform
+            </p>
+
+          </div>
 
 
 
